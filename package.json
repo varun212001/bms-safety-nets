@@ -3,9 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "description": "BMS Safety Nets website with admin console",
-  "scripts": {
-    "start": "node server.js"
-  },
   "dependencies": {
     "@vercel/blob": "^1.0.0"
   },
