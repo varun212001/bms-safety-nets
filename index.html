@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional safety net installation for construction sites, buildings, industrial facilities and sports venues.">
+  <title>BMS Safety Nets | Professional Safety Net Installation</title>
+  <link rel="icon" type="image/png" href="Image/1000475921.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo"><img id="site-logo" src="Image/1000475921.png" alt="BMS Safety Nets logo"></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-small">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+        <p class="eyebrow" id="hero-eyebrow"></p>
+        <h1 id="hero-title"></h1>
+        <p class="lead" id="hero-lead"></p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Request a Free Quote</a>
+          <a href="#services" class="btn btn-outline">Our Services</a>
+        </div>
+        <ul class="hero-stats" id="hero-stats"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow" id="services-eyebrow"></p>
+          <h2 id="services-title"></h2>
+          <p id="services-intro"></p>
+        </header>
+
+        <div class="grid grid-3" id="services-grid"></div>
+      </div>
+    </section>
+
+    <section id="process" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow" id="process-eyebrow"></p>
+          <h2 id="process-title"></h2>
+          <p id="process-intro"></p>
+        </header>
+
+        <ol class="steps" id="process-steps"></ol>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow" id="projects-eyebrow"></p>
+          <h2 id="projects-title"></h2>
+          <p id="projects-intro"></p>
+        </header>
+
+        <div class="grid grid-3" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow" id="about-eyebrow"></p>
+          <h2 id="about-title"></h2>
+          <div id="about-paragraphs"></div>
+          <ul class="checklist" id="about-checklist"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow" id="testimonials-eyebrow"></p>
+          <h2 id="testimonials-title"></h2>
+        </header>
+        <div class="grid grid-3" id="testimonials-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-dark">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow" id="contact-eyebrow"></p>
+          <h2 id="contact-title"></h2>
+          <p id="contact-intro"></p>
+          <ul class="contact-details" id="contact-details"></ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+            <span class="error-msg" data-for="name"></span>
+          </div>
+          <div class="form-row">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+            <span class="error-msg" data-for="email"></span>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+          </div>
+          <div class="form-row">
+            <label for="service">Service Required</label>
+            <select id="service" name="service"></select>
+          </div>
+          <div class="form-row">
+            <label for="message">Project Details *</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="error-msg" data-for="message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Enquiry</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p id="footer-text"></p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

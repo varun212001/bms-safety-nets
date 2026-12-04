@@ -1,0 +1,269 @@
+:root {
+  --primary: #0a4dae;
+  --navy: #0b1f3f;
+  --light: #f5f7fb;
+  --muted: #5b6b82;
+  --border: #dbe3ef;
+  --danger: #b42318;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+  background: var(--light);
+  color: #1d2939;
+  font-size: 15px;
+}
+
+.btn {
+  display: inline-block;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: #fff;
+}
+
+.btn-small {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.85rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.login-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--navy);
+}
+
+.login-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: min(360px, 92vw);
+  display: grid;
+  gap: 0.75rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.login-box img {
+  width: 96px;
+  justify-self: center;
+}
+
+.login-box h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  text-align: center;
+  color: var(--navy);
+}
+
+.login-box label {
+  font-weight: 600;
+}
+
+.login-error {
+  color: var(--danger);
+  min-height: 1.2em;
+  margin: 0;
+}
+
+input,
+textarea {
+  width: 100%;
+  font: inherit;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.admin-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  background: var(--navy);
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.admin-actions .btn-outline {
+  color: #fff;
+  border-color: #fff;
+}
+
+#save-status {
+  font-size: 0.9rem;
+  margin-right: 0.5rem;
+}
+
+#save-status.status-error {
+  color: #ffb4ab;
+}
+
+#save-status.status-ok {
+  color: #9be7b5;
+}
+
+.admin-body {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: calc(100vh - 60px);
+}
+
+.admin-nav {
+  background: #fff;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0.5rem;
+  gap: 0.25rem;
+}
+
+.admin-nav button {
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  font: inherit;
+  cursor: pointer;
+  color: var(--navy);
+}
+
+.admin-nav button:hover {
+  background: var(--light);
+}
+
+.admin-nav button.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+.admin-main {
+  padding: 1.5rem;
+  max-width: 920px;
+  width: 100%;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  color: var(--navy);
+}
+
+.panel h3 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: 1rem;
+  color: var(--navy);
+}
+
+.panel > .btn-outline {
+  margin-top: 0.25rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.9rem;
+}
+
+.field > span {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.field small {
+  color: var(--muted);
+}
+
+.field img,
+.field video {
+  max-width: 100%;
+  max-height: 160px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  margin: 0.25rem 0;
+}
+
+.item-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: var(--light);
+}
+
+.item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 720px) {
+  .admin-body {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+}

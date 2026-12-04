@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Admin Console | BMS Safety Nets</title>
+  <link rel="icon" type="image/png" href="Image/1000475921.png">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <div id="login" class="login-screen" hidden>
+    <form id="login-form" class="login-box">
+      <img src="Image/1000475921.png" alt="BMS Safety Nets logo">
+      <h1>Admin Console</h1>
+      <label for="password">Password</label>
+      <input type="password" id="password" required autocomplete="current-password">
+      <button type="submit" class="btn btn-primary btn-block">Log in</button>
+      <p id="login-error" class="login-error" role="alert"></p>
+    </form>
+  </div>
+
+  <div id="app" class="admin-app" hidden>
+    <header class="admin-topbar">
+      <strong>Admin Console</strong>
+      <div class="admin-actions">
+        <span id="save-status" role="status"></span>
+        <a href="/" target="_blank" class="btn btn-outline btn-small">View site</a>
+        <button type="button" id="save-btn" class="btn btn-primary btn-small">Save changes</button>
+        <button type="button" id="logout-btn" class="btn btn-outline btn-small">Log out</button>
+      </div>
+    </header>
+    <div class="admin-body">
+      <nav class="admin-nav" id="admin-nav" aria-label="Admin sections"></nav>
+      <main class="admin-main" id="admin-main"></main>
+    </div>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

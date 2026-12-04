@@ -1,0 +1,178 @@
+{
+  "brand": {
+    "name": "BMS Safety Nets",
+    "tagline": "Professional Safety Net Installation.",
+    "logo": "Image/1000475921.png",
+    "footerText": "BMS Safety Nets. All rights reserved."
+  },
+  "hero": {
+    "background": "Image/hero-safety-net.jpg",
+    "eyebrow": "Certified Safety Net Installers",
+    "title": "Protecting People and Property at Height",
+    "lead": "We design, install, inspect and remove safety nets for construction sites, commercial buildings and industrial facilities. Fully compliant, fast to mobilise and backed by a strict safety record.",
+    "stats": [
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "1,200+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": "100%",
+        "label": "Inspected & Certified"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Do",
+    "title": "Our Safety Net Services",
+    "intro": "Invisible grill safety nets in three thicknesses: 2 mm, 2.5 mm and 3.5 mm.",
+    "items": [
+      {
+        "title": "Child Safety Nets",
+        "text": "Protective nets for balconies, windows and openings to keep children safe at home."
+      },
+      {
+        "title": "Cat & Dog Safety Nets",
+        "text": "Invisible grill nets that keep cats and dogs safe on balconies, windows and terraces."
+      },
+      {
+        "title": "Monkey & Squirrel Nets",
+        "text": "Mesh nets that keep monkeys and squirrels away from balconies, roofs and openings."
+      },
+      {
+        "title": "Coconut Tree Safety Nets",
+        "text": "Netting around coconut trees that catches falling nuts and protects people and property below."
+      },
+      {
+        "title": "Sports & Football Nets",
+        "text": "Ball-stop netting for sports grounds and football fields in 2 mm to 3.5 mm invisible grill."
+      },
+      {
+        "title": "Cricket Nets",
+        "text": "Cricket ground and practice nets that stop balls reaching roads, buildings and neighbouring areas."
+      },
+      {
+        "title": "Apartment & Shed Covering",
+        "text": "Covering nets for apartments, terraces and top sheds that shield them from debris and falling objects."
+      },
+      {
+        "title": "PJ Net",
+        "text": "Invisible grill net in 2 mm, 2.5 mm and 3.5 mm for balconies and openings."
+      },
+      {
+        "title": "Cloth Anchor",
+        "text": "Anchor points that hold nets firmly in place for a tight and secure installation."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How It Works",
+    "title": "From Survey to Safe Site",
+    "intro": "A clear, structured process so you always know what to expect.",
+    "steps": [
+      {
+        "title": "Site Survey",
+        "text": "Our engineers visit your site to assess risks, access points and load requirements."
+      },
+      {
+        "title": "Design & Quote",
+        "text": "You receive a detailed proposal with net specification, layout drawings and a fixed price."
+      },
+      {
+        "title": "Installation",
+        "text": "Our trained crew installs the system safely and quickly, with minimal disruption to your work."
+      },
+      {
+        "title": "Inspection & Handover",
+        "text": "We test, inspect and certify the installation, then provide full documentation for your records."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Our Work",
+    "title": "Recent Projects",
+    "intro": "A selection of recent installations across residential, commercial and industrial sites.",
+    "items": [
+      {
+        "title": "Residential Balcony Netting",
+        "text": "Safety netting fitted to a high-rise residential balcony.",
+        "media": "Image/IMG-20261202-WA0041.jpg",
+        "type": "image"
+      },
+      {
+        "title": "Stairwell Safety Netting",
+        "text": "Vertical netting along a staircase during fit-out.",
+        "media": "Image/IMG-20261202-WA0036.jpg",
+        "type": "image"
+      },
+      {
+        "title": "Floor Void Protection",
+        "text": "Netting installed over an open floor void for worker safety.",
+        "media": "Image/IMG-20261202-WA0022%281%29.jpg",
+        "type": "image"
+      },
+      {
+        "title": "Facade Netting",
+        "text": "Netting fitted to the exterior of a building.",
+        "media": "Image/IMG-20261202-WA0027.jpg",
+        "type": "image"
+      },
+      {
+        "title": "Night-Time Balcony Netting",
+        "text": "Balcony netting on a residential building.",
+        "media": "Image/IMG-20261202-WA0043.jpg",
+        "type": "image"
+      },
+      {
+        "title": "Installation Video",
+        "text": "Video of a recent safety net installation.",
+        "media": "Image/VID-20261202-WA0048.mp4",
+        "type": "video"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "title": "A Team You Can Trust With Safety",
+    "paragraphs": [
+      "BMS Safety Nets is a locally based specialist in safety netting. We have spent over fifteen years protecting workers, the public and property on sites of every size.",
+      "Our installers hold current training and certification, and every installation is designed to meet or exceed the relevant standards and regulations."
+    ],
+    "checklist": [
+      "Fully insured and certified crews",
+      "Engineered designs and load calculations",
+      "Rapid mobilisation for urgent works",
+      "Comprehensive method statements and documentation"
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "What Our Clients Say",
+    "items": [
+      {
+        "quote": "The team arrived on time, installed the nets quickly and kept the site tidy throughout. Excellent work.",
+        "author": "Site Manager, Main Contractor"
+      },
+      {
+        "quote": "Clear quote, professional crew and full documentation at handover. We will use them again on our next project.",
+        "author": "Project Director, Property Developer"
+      },
+      {
+        "quote": "Responsive, knowledgeable and safety-focused. They solved a tricky access problem that others could not.",
+        "author": "Facilities Manager, Industrial Client"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Get in Touch",
+    "title": "Request a Free Site Survey",
+    "intro": "Tell us about your project and we will get back to you within one working day.",
+    "phone": "+44 (0)00 2456876543",
+    "email": "info@bmssafetynets.example",
+    "address": "123 Example Street, Your Town, AB1 2CD",
+    "hours": "Mon–Fri, 7:00–17:00"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "bms-safety-nets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BMS Safety Nets website with admin console",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
